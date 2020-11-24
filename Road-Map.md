@@ -2,6 +2,7 @@
 
 # Road to 1.0: Galactic Campaign
 ## 0.3: Simulated space combat
+* Database
 * Weapons
 * Ships
 * Fleets
